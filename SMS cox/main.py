@@ -45,6 +45,6 @@ def main():
             print("Invalid option. Please try again.")
 
 
-# Start the program
+# (Start the program)
 if __name__ == "__main__":
     main()
